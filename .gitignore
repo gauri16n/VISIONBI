@@ -1,9 +1,22 @@
+# Dependencies
 node_modules/
-.env
-dist/
+__pycache__/
 .venv/
 venv/
-__pycache__/
 *.pyc
-.vscode/
+
+# Build files
+dist/
+
+# Environment variables / secrets
+.env
+
+# Logs
 *.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
